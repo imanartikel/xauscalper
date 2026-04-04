@@ -1,0 +1,34 @@
+global:
+  timeframe: "1h"
+  candle_limit: 200
+  swing_window: 5
+  n_clusters: 4
+  sr_threshold_pct: 0.5    # price must be within this % of a zone to trigger
+  risk_per_trade_pct: 1.0  # % of balance risked per trade
+  stop_loss_pct: 2.0        # default SL distance from entry
+  take_profit_pct: 4.0      # default TP (2:1 R:R)
+  max_open_trades: 3
+  daily_loss_limit_pct: 5.0 # halt new trades if daily loss exceeds this
+  paper_mode: true           # set false when ready for live execution
+
+pairs:
+  BTC/USDT:
+    enabled: true
+    stop_loss_pct: 2.0
+    n_clusters: 5            # BTC has more S/R structure, use more clusters
+
+  ETH/USDT:
+    enabled: true
+    stop_loss_pct: 2.5
+
+  SOL/USDT:
+    enabled: true
+    stop_loss_pct: 3.0       # more volatile, wider stop needed
+
+  BNB/USDT:
+    enabled: true
+    stop_loss_pct: 2.0
+
+  XRP/USDT:
+    enabled: false           # disabled until backtested
+    stop_loss_pct: 2.5
