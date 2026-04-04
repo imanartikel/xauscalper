@@ -1,0 +1,33 @@
+global:
+  timeframe: "1h"
+  candle_limit: 200
+  swing_window: 5
+  n_clusters: 4
+  sr_threshold_pct: 0.5
+  risk_per_trade_pct: 1.0
+  stop_loss_pct: 3.5
+  take_profit_pct: 7.0
+  max_open_trades: 5
+  daily_loss_limit_pct: 5.0
+  paper_mode: true
+  market_bias: "short"     # 'long' | 'short' | 'both' — filters signal direction
+  leverage: 5
+  margin_type: "cross"
+  starting_balance: 50
+
+pairs:
+  BNB/USDT:
+    enabled: true
+
+  DOGE/USDT:
+    enabled: true
+
+  ETH/USDT:
+    enabled: true
+
+  ADA/USDT:
+    enabled: false
+
+  SUI/USDT:
+    enabled: false
+    n_clusters: 5            # newer listing, more clusters for thinner history
