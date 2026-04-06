@@ -1,0 +1,448 @@
+
+----------------------------------------------------------------------
+  Fetching NEAR/USDT  [2022-01-01 ??? 2022-12-31]  1h
+----------------------------------------------------------------------
+23:04:51 [INFO] Fetching future NEAR/USDT 2022-01-01 ??? 2022-12-31 (1h)
+23:04:58 [INFO] NEAR/USDT  fetched 8761 candles  2022-01-01 ??? 2023-01-01
+23:04:58 [INFO]   NEAR/USDT  8761 candles  2022-01-01 ??? 2023-01-01
+23:04:58 [INFO] NEAR/USDT  futures backtest  candles=8761  leverage=5x  balance=$50.00  bias=short
+23:05:01 [INFO] timestamp     SELL  entry=14.8571  SL=15.3771  TP=13.8171  close 14.8571 within 0.27% below zone 14.8966 (strength=1)
+23:05:01 [INFO] timestamp     SELL  entry=15.2973  SL=15.8327  TP=14.2265  close 15.2973 within 0.14% below zone 15.3183 (strength=1)
+23:05:01 [INFO] timestamp     SELL  entry=15.5096  SL=16.0524  TP=14.4239  close 15.5096 within 0.45% below zone 15.5800 (strength=2)
+23:05:01 [INFO] timestamp     SELL  entry=14.9743  SL=15.4984  TP=13.9261  close 14.9743 within 0.05% below zone 14.9813 (strength=5)
+23:05:01 [INFO] timestamp     SELL  entry=14.9080  SL=15.4298  TP=13.8644  close 14.9080 within 0.49% below zone 14.9813 (strength=5)
+23:05:01 [INFO] timestamp     SELL  entry=13.5152  SL=13.9882  TP=12.5691  close 13.5152 within 0.34% below zone 13.5607 (strength=4)
+23:05:01 [INFO] timestamp     SELL  entry=14.4964  SL=15.0038  TP=13.4817  close 14.4964 within 0.40% below zone 14.5553 (strength=9)
+23:05:01 [INFO] timestamp     SELL  entry=15.6387  SL=16.1861  TP=14.5440  close 15.6387 within 0.48% below zone 15.7147 (strength=7)
+23:05:01 [INFO] timestamp     SELL  entry=17.6099  SL=18.2262  TP=16.3772  close 17.6099 within 0.17% below zone 17.6402 (strength=8)
+23:05:01 [INFO] timestamp     SELL  entry=19.5962  SL=20.2821  TP=18.2245  close 19.5962 within 0.46% below zone 19.6867 (strength=9)
+23:05:01 [INFO] timestamp     SELL  entry=17.4742  SL=18.0858  TP=16.2510  close 17.4742 within 0.39% below zone 17.5420 (strength=13)
+23:05:02 [INFO] timestamp     SELL  entry=15.7720  SL=16.3240  TP=14.6680  close 15.7720 within 0.38% below zone 15.8315 (strength=12)
+23:05:02 [INFO] timestamp     SELL  entry=11.2690  SL=11.6634  TP=10.4802  close 11.2690 within 0.13% below zone 11.2835 (strength=4)
+23:05:02 [INFO] timestamp     SELL  entry=11.2540  SL=11.6479  TP=10.4662  close 11.2540 within 0.26% below zone 11.2835 (strength=4)
+23:05:02 [INFO] timestamp     SELL  entry=11.2700  SL=11.6645  TP=10.4811  close 11.2700 within 0.47% below zone 11.3232 (strength=13)
+23:05:02 [INFO] timestamp     SELL  entry=11.3150  SL=11.7110  TP=10.5229  close 11.3150 within 0.07% below zone 11.3232 (strength=13)
+23:05:02 [INFO] timestamp     SELL  entry=11.2950  SL=11.6903  TP=10.5044  close 11.2950 within 0.25% below zone 11.3232 (strength=13)
+23:05:02 [INFO] timestamp     SELL  entry=11.1050  SL=11.4937  TP=10.3277  close 11.1050 within 0.08% below zone 11.1141 (strength=18)
+23:05:02 [INFO] timestamp     SELL  entry=11.0340  SL=11.4202  TP=10.2616  close 11.0340 within 0.48% below zone 11.0877 (strength=26)
+23:05:02 [INFO] timestamp     SELL  entry=11.0370  SL=11.4233  TP=10.2644  close 11.0370 within 0.32% below zone 11.0727 (strength=34)
+23:05:02 [INFO] timestamp     SELL  entry=11.0640  SL=11.4512  TP=10.2895  close 11.0640 within 0.08% below zone 11.0727 (strength=34)
+23:05:03 [INFO] timestamp     SELL  entry=10.9930  SL=11.3778  TP=10.2235  close 10.9930 within 0.33% below zone 11.0292 (strength=41)
+23:05:03 [INFO] timestamp     SELL  entry=10.8930  SL=11.2743  TP=10.1305  close 10.8930 within 0.38% below zone 10.9350 (strength=47)
+23:05:03 [INFO] timestamp     SELL  entry=10.8800  SL=11.2608  TP=10.1184  close 10.8800 within 0.29% below zone 10.9112 (strength=49)
+23:05:03 [INFO] timestamp     SELL  entry=10.9310  SL=11.3136  TP=10.1658  close 10.9310 within 0.05% below zone 10.9365 (strength=53)
+23:05:04 [INFO] timestamp     SELL  entry=11.2060  SL=11.5982  TP=10.4216  close 11.2060 within 0.30% below zone 11.2394 (strength=57)
+23:05:04 [INFO] timestamp     SELL  entry=11.2090  SL=11.6013  TP=10.4244  close 11.2090 within 0.27% below zone 11.2394 (strength=57)
+23:05:05 [INFO] timestamp     SELL  entry=11.1730  SL=11.5641  TP=10.3909  close 11.1730 within 0.19% below zone 11.1947 (strength=74)
+23:05:05 [INFO] timestamp     SELL  entry=11.1780  SL=11.5692  TP=10.3955  close 11.1780 within 0.15% below zone 11.1947 (strength=74)
+23:05:05 [INFO] timestamp     SELL  entry=11.1960  SL=11.5879  TP=10.4123  close 11.1960 within 0.00% below zone 11.1964 (strength=80)
+23:05:05 [INFO] timestamp     SELL  entry=11.1090  SL=11.4978  TP=10.3314  close 11.1090 within 0.29% below zone 11.1409 (strength=88)
+23:05:05 [INFO] timestamp     SELL  entry=11.1130  SL=11.5020  TP=10.3351  close 11.1130 within 0.07% below zone 11.1208 (strength=93)
+23:05:05 [INFO] timestamp     SELL  entry=11.1040  SL=11.4926  TP=10.3267  close 11.1040 within 0.22% below zone 11.1288 (strength=96)
+23:05:06 [INFO] timestamp     SELL  entry=11.0740  SL=11.4616  TP=10.2988  close 11.0740 within 0.34% below zone 11.1113 (strength=102)
+23:05:06 [INFO] timestamp     SELL  entry=13.7550  SL=14.2364  TP=12.7921  close 13.7550 within 0.25% below zone 13.7896 (strength=54)
+23:05:06 [INFO] timestamp     SELL  entry=14.0310  SL=14.5221  TP=13.0488  close 14.0310 within 0.38% below zone 14.0847 (strength=59)
+23:05:06 [INFO] timestamp     SELL  entry=17.8890  SL=18.5151  TP=16.6368  close 17.8890 within 0.21% below zone 17.9275 (strength=38)
+23:05:07 [INFO] timestamp     SELL  entry=17.8660  SL=18.4913  TP=16.6154  close 17.8660 within 0.31% below zone 17.9220 (strength=41)
+23:05:07 [INFO] timestamp     SELL  entry=15.1040  SL=15.6326  TP=14.0467  close 15.1040 within 0.41% below zone 15.1661 (strength=68)
+23:05:08 [INFO] timestamp     SELL  entry=15.1670  SL=15.6978  TP=14.1053  close 15.1670 within 0.10% below zone 15.1824 (strength=73)
+23:05:08 [INFO] timestamp     SELL  entry=15.1250  SL=15.6544  TP=14.0663  close 15.1250 within 0.40% below zone 15.1861 (strength=76)
+23:05:08 [INFO] timestamp     SELL  entry=12.3920  SL=12.8257  TP=11.5246  close 12.3920 within 0.04% below zone 12.3973 (strength=94)
+23:05:09 [INFO] timestamp     SELL  entry=12.3410  SL=12.7729  TP=11.4771  close 12.3410 within 0.32% below zone 12.3803 (strength=102)
+23:05:09 [INFO] timestamp     SELL  entry=12.3150  SL=12.7460  TP=11.4529  close 12.3150 within 0.26% below zone 12.3474 (strength=108)
+23:05:09 [INFO] timestamp     SELL  entry=10.0890  SL=10.4421  TP=9.3828  close 10.0890 within 0.43% below zone 10.1324 (strength=135)
+23:05:12 [INFO] timestamp     SELL  entry=6.0430  SL=6.2545  TP=5.6200  close 6.0430 within 0.16% below zone 6.0526 (strength=65)
+23:05:19 [INFO] timestamp     SELL  entry=4.4580  SL=4.6140  TP=4.1459  close 4.4580 within 0.27% below zone 4.4702 (strength=208)
+23:05:19 [INFO] timestamp     SELL  entry=4.4510  SL=4.6068  TP=4.1394  close 4.4510 within 0.05% below zone 4.4532 (strength=211)
+23:05:19 [INFO] timestamp     SELL  entry=4.4580  SL=4.6140  TP=4.1459  close 4.4580 within 0.22% below zone 4.4677 (strength=216)
+23:05:20 [INFO] timestamp     SELL  entry=4.4520  SL=4.6078  TP=4.1404  close 4.4520 within 0.26% below zone 4.4634 (strength=219)
+23:05:20 [INFO] timestamp     SELL  entry=4.4470  SL=4.6026  TP=4.1357  close 4.4470 within 0.29% below zone 4.4599 (strength=227)
+23:05:21 [INFO] timestamp     SELL  entry=4.4150  SL=4.5695  TP=4.1059  close 4.4150 within 0.41% below zone 4.4333 (strength=239)
+23:05:21 [INFO] timestamp     SELL  entry=4.4280  SL=4.5830  TP=4.1180  close 4.4280 within 0.12% below zone 4.4333 (strength=239)
+23:05:21 [INFO] timestamp     SELL  entry=4.4150  SL=4.5695  TP=4.1059  close 4.4150 within 0.38% below zone 4.4317 (strength=244)
+23:05:21 [INFO] timestamp     SELL  entry=4.4280  SL=4.5830  TP=4.1180  close 4.4280 within 0.09% below zone 4.4321 (strength=248)
+23:05:21 [INFO] timestamp     SELL  entry=4.4190  SL=4.5737  TP=4.1097  close 4.4190 within 0.28% below zone 4.4316 (strength=251)
+23:05:21 [INFO] timestamp     SELL  entry=4.4170  SL=4.5716  TP=4.1078  close 4.4170 within 0.29% below zone 4.4298 (strength=259)
+23:05:26 [INFO] timestamp     SELL  entry=4.5060  SL=4.6637  TP=4.1906  close 4.5060 within 0.40% below zone 4.5240 (strength=361)
+23:05:27 [INFO] timestamp     SELL  entry=4.5100  SL=4.6678  TP=4.1943  close 4.5100 within 0.23% below zone 4.5204 (strength=366)
+23:05:28 [INFO] timestamp     SELL  entry=4.5190  SL=4.6772  TP=4.2027  close 4.5190 within 0.32% below zone 4.5337 (strength=385)
+23:05:45 [INFO] NEAR/USDT  futures backtest done  {'pair': 'NEAR/USDT', 'leverage': '5x', 'initial_balance': 50.0, 'final_balance': 56.7374, 'total_return_pct': 13.47, 'total_trades': 60, 'win_rate_pct': 36.7, 'profit_factor': 1.073, 'expectancy_usdt': 0.1123, 'max_drawdown_pct': 28.86, 'liquidations': 0}
+
+======================================================================
+                              NEAR/USDT                               
+======================================================================
+  Leverage          : 5x
+  Initial Balance   : $50.00
+  Final Balance     : $56.7374
+  Total Return      : +13.47%
+  Total Trades      : 60
+  Win Rate          : 36.7%
+  Profit Factor     : 1.073
+  Expectancy        : $0.1123 / trade
+  Max Drawdown      : 28.86%
+  Liquidations      : 0
+
+  --- Trade Log (60 trades) ---
+
+          entry_time         exit_time  side    entry exit_price       sl       tp      pnl exit_reason  liquidated
+0   2022-01-02 07:00  2022-01-03 18:00  SELL  14.8512    15.3709  15.3771  13.8171  -2.4990          SL       False
+1   2022-01-03 21:00  2022-01-03 22:00  SELL  15.2912    15.8264  15.8327  14.2265  -2.3741          SL       False
+2   2022-01-06 06:00  2022-01-06 13:00  SELL  15.5034    16.0460  16.0524  14.4239  -2.2554          SL       False
+3   2022-01-07 23:00  2022-01-08 00:00  SELL  14.9683    15.4922  15.4984  13.9261  -2.1427          SL       False
+4   2022-01-08 14:00  2022-01-08 17:00  SELL  14.9020    13.8700  15.4298  13.8644  +4.0280          TP       False
+5   2022-01-10 00:00  2022-01-10 07:00  SELL  13.5098    13.9826  13.9882  12.5691  -2.2369          SL       False
+6   2022-01-10 09:00  2022-01-10 16:00  SELL  14.4906    14.9978  15.0038  13.4817  -2.1251          SL       False
+7   2022-01-11 01:00  2022-01-11 02:00  SELL  15.6324    16.1796  16.1861  14.5440  -2.0189          SL       False
+8   2022-01-12 22:00  2022-01-13 08:00  SELL  17.6029    18.2190  18.2262  16.3772  -1.9180          SL       False
+9   2022-01-17 03:00  2022-01-17 16:00  SELL  19.5884    18.2318  20.2821  18.2245  +3.6056          TP       False
+10  2022-01-19 01:00  2022-01-19 22:00  SELL  17.4672    16.2575  18.0858  16.2510  +3.9621          TP       False
+11  2022-01-20 22:00  2022-01-21 01:00  SELL  15.7657    14.6738  16.3240  14.6680  +4.3540          TP       False
+12  2022-01-22 23:00  2022-01-23 00:00  SELL  11.2645    11.6587  11.6634  10.4802  -2.4180          SL       False
+13  2022-01-23 16:00  2022-01-23 23:00  SELL  11.2495    11.6432  11.6479  10.4662  -2.2971          SL       False
+14  2022-01-27 00:00  2022-01-27 03:00  SELL  11.2655    10.4853  11.6645  10.4811  +4.3183          TP       False
+15  2022-01-27 12:00  2022-01-27 14:00  SELL  11.3105    11.7063  11.7110  10.5229  -2.3982          SL       False
+16  2022-01-27 16:00  2022-01-27 20:00  SELL  11.2905    10.5086  11.6903  10.5044  +4.5082          TP       False
+17  2022-01-29 08:00  2022-01-30 19:00  SELL  11.1006    10.3318  11.4937  10.3277  +4.9540          TP       False
+18  2022-02-01 20:00  2022-02-02 12:00  SELL  11.0296    11.4156  11.4202  10.2616  -2.7512          SL       False
+19  2022-02-04 01:00  2022-02-04 10:00  SELL  11.0326    11.4187  11.4233  10.2644  -2.6137          SL       False
+20  2022-02-04 14:00  2022-02-04 15:00  SELL  11.0596    11.4467  11.4512  10.2895  -2.4831          SL       False
+21  2022-02-12 21:00  2022-02-13 18:00  SELL  10.9886    10.2276  11.3778  10.2235  +4.6678          TP       False
+22  2022-02-15 08:00  2022-02-15 10:00  SELL  10.8886    11.2697  11.2743  10.1305  -2.5923          SL       False
+23  2022-02-16 15:00  2022-02-16 20:00  SELL  10.8756    11.2563  11.2608  10.1184  -2.4627          SL       False
+24  2022-02-17 15:00  2022-02-18 14:00  SELL  10.9266    10.1699  11.3136  10.1658  +4.6295          TP       False
+25  2022-03-01 16:00  2022-03-01 18:00  SELL  11.2015    11.5936  11.5982  10.4216  -2.5710          SL       False
+26  2022-03-02 08:00  2022-03-03 08:00  SELL  11.2045    11.5967  11.6013  10.4244  -2.4425          SL       False
+27  2022-03-09 11:00  2022-03-09 23:00  SELL  11.1685    11.5594  11.5641  10.3909  -2.3204          SL       False
+28  2022-03-10 05:00  2022-03-11 04:00  SELL  11.1735    10.3997  11.5692  10.3955  +4.3620          TP       False
+29  2022-03-11 13:00  2022-03-11 17:00  SELL  11.1915    10.4164  11.5879  10.4123  +4.7934          TP       False
+30  2022-03-17 14:00  2022-03-19 00:00  SELL  11.1046    11.4932  11.4978  10.3314  -2.6620          SL       False
+31  2022-03-19 08:00  2022-03-19 16:00  SELL  11.1086    11.4974  11.5020  10.3351  -2.5290          SL       False
+32  2022-03-20 03:00  2022-03-22 04:00  SELL  11.0996    11.4880  11.4926  10.3267  -2.4026          SL       False
+33  2022-03-22 20:00  2022-03-23 15:00  SELL  11.0696    11.4570  11.4616  10.2988  -2.2825          SL       False
+34  2022-03-29 14:00  2022-03-29 20:00  SELL  13.7495    14.2307  14.2364  12.7921  -2.1684          SL       False
+35  2022-04-01 17:00  2022-04-01 19:00  SELL  14.0254    14.5163  14.5221  13.0488  -2.0601          SL       False
+36  2022-04-04 23:00  2022-04-05 00:00  SELL  17.8818    16.6434  18.5151  16.6368  +3.8726          TP       False
+37  2022-04-08 18:00  2022-04-09 07:00  SELL  17.8589    16.6220  18.4913  16.6154  +4.2556          TP       False
+38  2022-04-18 05:00  2022-04-18 14:00  SELL  15.0980    15.6264  15.6326  14.0467  -2.3633          SL       False
+39  2022-04-22 15:00  2022-04-23 09:00  SELL  15.1609    15.6916  15.6978  14.1053  -2.2452          SL       False
+40  2022-04-24 13:00  2022-04-25 00:00  SELL  15.1189    14.0719  15.6544  14.0663  +4.2207          TP       False
+41  2022-04-29 00:00  2022-04-29 18:00  SELL  12.3870    11.5292  12.8257  11.5246  +4.6381          TP       False
+42  2022-05-04 12:00  2022-05-04 19:00  SELL  12.3361    12.7678  12.7729  11.4771  -2.5758          SL       False
+43  2022-05-05 14:00  2022-05-05 15:00  SELL  12.3101    11.4575  12.7460  11.4529  +4.8420          TP       False
+44  2022-05-08 03:00  2022-05-08 10:00  SELL  10.0850    10.4379  10.4421   9.3828  -2.6890          SL       False
+45  2022-05-31 01:00  2022-05-31 02:00  SELL   6.0406     6.2520   6.2545   5.6200  -2.5546          SL       False
+46  2022-07-19 18:00  2022-07-19 23:00  SELL   4.4562     4.6122   4.6140   4.1459  -2.4270          SL       False
+47  2022-07-20 11:00  2022-07-20 23:00  SELL   4.4492     4.1411   4.6068   4.1394  +4.5623          TP       False
+48  2022-07-21 20:00  2022-07-22 05:00  SELL   4.4562     4.6122   4.6140   4.1459  -2.5337          SL       False
+49  2022-07-22 19:00  2022-07-23 18:00  SELL   4.4502     4.1420   4.6078   4.1404  +4.7629          TP       False
+50  2022-07-24 22:00  2022-07-25 01:00  SELL   4.4452     4.1374   4.6026   4.1357  +5.2339          TP       False
+51  2022-07-28 21:00  2022-07-29 05:00  SELL   4.4132     4.5677   4.5695   4.1059  -2.9067          SL       False
+52  2022-07-29 08:00  2022-07-30 15:00  SELL   4.4262     4.5811   4.5830   4.1180  -2.7614          SL       False
+53  2022-07-31 03:00  2022-07-31 18:00  SELL   4.4132     4.5677   4.5695   4.1059  -2.6234          SL       False
+54  2022-07-31 20:00  2022-08-01 18:00  SELL   4.4262     4.1197   4.5830   4.1180  +4.9316          TP       False
+55  2022-08-02 17:00  2022-08-03 17:00  SELL   4.4172     4.5718   4.5737   4.1097  -2.7388          SL       False
+56  2022-08-05 00:00  2022-08-05 04:00  SELL   4.4152     4.5698   4.5716   4.1078  -2.6019          SL       False
+57  2022-09-06 16:00  2022-09-06 17:00  SELL   4.5042     4.1923   4.6637   4.1906  +4.8911          TP       False
+58  2022-09-08 03:00  2022-09-08 23:00  SELL   4.5082     4.6660   4.6678   4.1943  -2.7163          SL       False
+59  2022-09-14 22:00  2022-09-15 15:00  SELL   4.5172     4.2044   4.6772   4.2027  +5.1062          TP       False
+
+
+----------------------------------------------------------------------
+  Fetching LINK/USDT  [2022-01-01 ??? 2022-12-31]  1h
+----------------------------------------------------------------------
+23:05:45 [INFO] Fetching future LINK/USDT 2022-01-01 ??? 2022-12-31 (1h)
+23:05:51 [INFO] LINK/USDT  fetched 8761 candles  2022-01-01 ??? 2023-01-01
+23:05:51 [INFO]   LINK/USDT  8761 candles  2022-01-01 ??? 2023-01-01
+23:05:51 [INFO] LINK/USDT  futures backtest  candles=8761  leverage=5x  balance=$50.00  bias=short
+23:05:52 [INFO] timestamp     SELL  entry=22.1320  SL=22.9066  TP=20.5828  close 22.1320 within 0.27% below zone 22.1930 (strength=1)
+23:05:52 [INFO] timestamp     SELL  entry=23.8090  SL=24.6423  TP=22.1424  close 23.8090 within 0.33% below zone 23.8870 (strength=1)
+23:05:52 [INFO] timestamp     SELL  entry=24.5340  SL=25.3927  TP=22.8166  close 24.5340 within 0.01% below zone 24.5363 (strength=3)
+23:05:52 [INFO] timestamp     SELL  entry=23.4870  SL=24.3090  TP=21.8429  close 23.4870 within 0.24% below zone 23.5438 (strength=6)
+23:05:52 [INFO] timestamp     SELL  entry=25.3680  SL=26.2559  TP=23.5922  close 25.3680 within 0.04% below zone 25.3793 (strength=6)
+23:05:52 [INFO] timestamp     SELL  entry=25.3060  SL=26.1917  TP=23.5346  close 25.3060 within 0.29% below zone 25.3793 (strength=6)
+23:05:52 [INFO] timestamp     SELL  entry=27.2540  SL=28.2079  TP=25.3462  close 27.2540 within 0.43% below zone 27.3717 (strength=3)
+23:05:52 [INFO] timestamp     SELL  entry=27.5880  SL=28.5536  TP=25.6568  close 27.5880 within 0.11% below zone 27.6180 (strength=6)
+23:05:52 [INFO] timestamp     SELL  entry=27.5610  SL=28.5256  TP=25.6317  close 27.5610 within 0.21% below zone 27.6180 (strength=6)
+23:05:52 [INFO] timestamp     SELL  entry=25.4760  SL=26.3677  TP=23.6927  close 25.4760 within 0.23% below zone 25.5344 (strength=11)
+23:05:52 [INFO] timestamp     SELL  entry=23.9090  SL=24.7458  TP=22.2354  close 23.9090 within 0.22% below zone 23.9607 (strength=10)
+23:05:52 [INFO] timestamp     SELL  entry=21.6020  SL=22.3581  TP=20.0899  close 21.6020 within 0.06% below zone 21.6147 (strength=9)
+23:05:53 [INFO] timestamp     SELL  entry=15.6510  SL=16.1988  TP=14.5554  close 15.6510 within 0.33% below zone 15.7030 (strength=12)
+23:05:53 [INFO] timestamp     SELL  entry=15.4110  SL=15.9504  TP=14.3322  close 15.4110 within 0.17% below zone 15.4373 (strength=14)
+23:05:53 [INFO] timestamp     SELL  entry=17.5920  SL=18.2077  TP=16.3606  close 17.5920 within 0.37% below zone 17.6566 (strength=25)
+23:05:54 [INFO] timestamp     SELL  entry=18.0730  SL=18.7056  TP=16.8079  close 18.0730 within 0.46% below zone 18.1565 (strength=19)
+23:05:54 [INFO] timestamp     SELL  entry=18.2390  SL=18.8774  TP=16.9623  close 18.2390 within 0.08% below zone 18.2544 (strength=25)
+23:05:54 [INFO] timestamp     SELL  entry=15.7820  SL=16.3344  TP=14.6773  close 15.7820 within 0.03% below zone 15.7875 (strength=38)
+23:05:54 [INFO] timestamp     SELL  entry=15.7820  SL=16.3344  TP=14.6773  close 15.7820 within 0.40% below zone 15.8447 (strength=51)
+23:05:55 [INFO] timestamp     SELL  entry=14.9070  SL=15.4287  TP=13.8635  close 14.9070 within 0.06% below zone 14.9163 (strength=59)
+23:05:55 [INFO] timestamp     SELL  entry=14.8810  SL=15.4018  TP=13.8393  close 14.8810 within 0.14% below zone 14.9013 (strength=68)
+23:05:56 [INFO] timestamp     SELL  entry=14.1950  SL=14.6918  TP=13.2013  close 14.1950 within 0.42% below zone 14.2553 (strength=97)
+23:05:57 [INFO] timestamp     SELL  entry=17.0740  SL=17.6716  TP=15.8788  close 17.0740 within 0.17% below zone 17.1035 (strength=78)
+23:05:57 [INFO] timestamp     SELL  entry=17.0480  SL=17.6447  TP=15.8546  close 17.0480 within 0.32% below zone 17.1027 (strength=87)
+23:05:57 [INFO] timestamp     SELL  entry=17.0510  SL=17.6478  TP=15.8574  close 17.0510 within 0.47% below zone 17.1318 (strength=101)
+23:05:57 [INFO] timestamp     SELL  entry=17.0980  SL=17.6964  TP=15.9011  close 17.0980 within 0.26% below zone 17.1418 (strength=104)
+23:05:58 [INFO] timestamp     SELL  entry=14.3520  SL=14.8543  TP=13.3474  close 14.3520 within 0.50% below zone 14.4236 (strength=121)
+23:05:58 [INFO] timestamp     SELL  entry=14.3750  SL=14.8781  TP=13.3688  close 14.3750 within 0.07% below zone 14.3846 (strength=134)
+23:05:59 [INFO] timestamp     SELL  entry=14.3090  SL=14.8098  TP=13.3074  close 14.3090 within 0.31% below zone 14.3538 (strength=138)
+23:06:03 [INFO] timestamp     SELL  entry=7.2140  SL=7.4665  TP=6.7090  close 7.2140 within 0.36% below zone 7.2397 (strength=62)
+23:06:05 [INFO] timestamp     SELL  entry=7.3190  SL=7.5752  TP=6.8067  close 7.3190 within 0.05% below zone 7.3225 (strength=110)
+23:06:05 [INFO] timestamp     SELL  entry=7.1710  SL=7.4220  TP=6.6690  close 7.1710 within 0.16% below zone 7.1827 (strength=124)
+23:06:06 [INFO] timestamp     SELL  entry=7.1450  SL=7.3951  TP=6.6448  close 7.1450 within 0.22% below zone 7.1605 (strength=133)
+23:06:06 [INFO] timestamp     SELL  entry=7.1290  SL=7.3785  TP=6.6300  close 7.1290 within 0.44% below zone 7.1605 (strength=133)
+23:06:06 [INFO] timestamp     SELL  entry=7.1600  SL=7.4106  TP=6.6588  close 7.1600 within 0.04% below zone 7.1626 (strength=141)
+23:06:09 [INFO] timestamp     SELL  entry=6.8750  SL=7.1156  TP=6.3937  close 6.8750 within 0.22% below zone 6.8904 (strength=209)
+23:06:09 [INFO] timestamp     SELL  entry=6.8710  SL=7.1115  TP=6.3900  close 6.8710 within 0.40% below zone 6.8983 (strength=216)
+23:06:10 [INFO] timestamp     SELL  entry=6.8710  SL=7.1115  TP=6.3900  close 6.8710 within 0.39% below zone 6.8979 (strength=220)
+23:06:10 [INFO] timestamp     SELL  entry=6.8890  SL=7.1301  TP=6.4068  close 6.8890 within 0.10% below zone 6.8962 (strength=223)
+23:06:10 [INFO] timestamp     SELL  entry=6.8530  SL=7.0929  TP=6.3733  close 6.8530 within 0.37% below zone 6.8785 (strength=234)
+23:06:10 [INFO] timestamp     SELL  entry=6.8590  SL=7.0991  TP=6.3789  close 6.8590 within 0.28% below zone 6.8785 (strength=234)
+23:06:13 [INFO] timestamp     SELL  entry=7.1670  SL=7.4178  TP=6.6653  close 7.1670 within 0.20% below zone 7.1814 (strength=301)
+23:06:14 [INFO] timestamp     SELL  entry=7.1400  SL=7.3899  TP=6.6402  close 7.1400 within 0.44% below zone 7.1715 (strength=315)
+23:06:16 [INFO] timestamp     SELL  entry=7.1160  SL=7.3651  TP=6.6179  close 7.1160 within 0.15% below zone 7.1268 (strength=353)
+23:06:16 [INFO] timestamp     SELL  entry=7.0990  SL=7.3475  TP=6.6021  close 7.0990 within 0.37% below zone 7.1255 (strength=363)
+23:06:17 [INFO] timestamp     SELL  entry=7.1240  SL=7.3733  TP=6.6253  close 7.1240 within 0.37% below zone 7.1507 (strength=378)
+23:06:18 [INFO] timestamp     SELL  entry=7.1430  SL=7.3930  TP=6.6430  close 7.1430 within 0.39% below zone 7.1708 (strength=396)
+23:06:18 [INFO] timestamp     SELL  entry=7.1390  SL=7.3889  TP=6.6393  close 7.1390 within 0.41% below zone 7.1683 (strength=407)
+23:06:19 [INFO] timestamp     SELL  entry=7.2000  SL=7.4520  TP=6.6960  close 7.2000 within 0.17% below zone 7.2125 (strength=440)
+23:06:21 [INFO] timestamp     SELL  entry=7.2110  SL=7.4634  TP=6.7062  close 7.2110 within 0.22% below zone 7.2272 (strength=459)
+23:06:21 [INFO] timestamp     SELL  entry=7.1980  SL=7.4499  TP=6.6941  close 7.1980 within 0.41% below zone 7.2274 (strength=467)
+23:06:22 [INFO] timestamp     SELL  entry=7.1870  SL=7.4385  TP=6.6839  close 7.1870 within 0.29% below zone 7.2082 (strength=500)
+23:06:23 [INFO] timestamp     SELL  entry=7.2280  SL=7.4810  TP=6.7220  close 7.2280 within 0.43% below zone 7.2594 (strength=546)
+23:06:24 [INFO] timestamp     SELL  entry=7.2450  SL=7.4986  TP=6.7378  close 7.2450 within 0.16% below zone 7.2566 (strength=553)
+23:06:26 [INFO] timestamp     SELL  entry=7.1710  SL=7.4220  TP=6.6690  close 7.1710 within 0.09% below zone 7.1771 (strength=599)
+23:06:32 [INFO] LINK/USDT  futures backtest done  {'pair': 'LINK/USDT', 'leverage': '5x', 'initial_balance': 50.0, 'final_balance': 73.3172, 'total_return_pct': 46.63, 'total_trades': 55, 'win_rate_pct': 40.0, 'profit_factor': 1.289, 'expectancy_usdt': 0.4239, 'max_drawdown_pct': 24.5, 'liquidations': 0}
+
+======================================================================
+                              LINK/USDT                               
+======================================================================
+  Leverage          : 5x
+  Initial Balance   : $50.00
+  Final Balance     : $73.3172
+  Total Return      : +46.63%
+  Total Trades      : 55
+  Win Rate          : 40.0%
+  Profit Factor     : 1.289
+  Expectancy        : $0.4239 / trade
+  Max Drawdown      : 24.50%
+  Liquidations      : 0
+
+  --- Trade Log (55 trades) ---
+
+          entry_time         exit_time  side    entry exit_price       sl       tp      pnl exit_reason  liquidated
+0   2022-01-03 10:00  2022-01-03 13:00  SELL  22.1231    22.8975  22.9066  20.5828  -2.4990          SL       False
+1   2022-01-04 11:00  2022-01-05 01:00  SELL  23.7995    24.6325  24.6423  22.1424  -2.3741          SL       False
+2   2022-01-06 14:00  2022-01-06 18:00  SELL  24.5242    25.3825  25.3927  22.8166  -2.2554          SL       False
+3   2022-01-07 08:00  2022-01-07 09:00  SELL  23.4776    24.2993  24.3090  21.8429  -2.1427          SL       False
+4   2022-01-08 15:00  2022-01-08 18:00  SELL  25.3579    23.6017  26.2559  23.5922  +4.0280          TP       False
+5   2022-01-09 00:00  2022-01-09 02:00  SELL  25.2959    26.1812  26.1917  23.5346  -2.2369          SL       False
+6   2022-01-09 07:00  2022-01-09 16:00  SELL  27.2431    28.1966  28.2079  25.3462  -2.1251          SL       False
+7   2022-01-10 09:00  2022-01-10 14:00  SELL  27.5770    25.6671  28.5536  25.6568  +3.9949          TP       False
+8   2022-01-10 17:00  2022-01-11 02:00  SELL  27.5500    28.5142  28.5256  25.6317  -2.2186          SL       False
+9   2022-01-13 16:00  2022-01-17 17:00  SELL  25.4658    23.7022  26.3677  23.6927  +4.1706          TP       False
+10  2022-01-17 18:00  2022-01-18 18:00  SELL  23.8994    22.2443  24.7458  22.2354  +4.5830          TP       False
+11  2022-01-19 21:00  2022-01-20 07:00  SELL  21.5934    22.3491  22.3581  20.0899  -2.5452          SL       False
+12  2022-01-25 18:00  2022-01-26 12:00  SELL  15.6447    16.1923  16.1988  14.5554  -2.4180          SL       False
+13  2022-01-27 14:00  2022-01-28 20:00  SELL  15.4048    15.9440  15.9504  14.3322  -2.2971          SL       False
+14  2022-02-06 20:00  2022-02-07 00:00  SELL  17.5850    18.2004  18.2077  16.3606  -2.1823          SL       False
+15  2022-02-08 19:00  2022-02-09 19:00  SELL  18.0658    18.6981  18.7056  16.8079  -2.0733          SL       False
+16  2022-02-10 08:00  2022-02-11 19:00  SELL  18.2317    16.9691  18.8774  16.9623  +3.8974          TP       False
+17  2022-02-12 22:00  2022-02-15 01:00  SELL  15.7757    16.3278  16.3344  14.6773  -2.1644          SL       False
+18  2022-02-18 02:00  2022-02-20 04:00  SELL  15.7757    14.6831  16.3344  14.6773  +4.0688          TP       False
+19  2022-02-28 23:00  2022-03-01 13:00  SELL  14.9010    15.4226  15.4287  13.8635  -2.2596          SL       False
+20  2022-03-04 00:00  2022-03-04 19:00  SELL  14.8750    13.8449  15.4018  13.8393  +4.2477          TP       False
+21  2022-03-18 03:00  2022-03-18 08:00  SELL  14.1893    14.6859  14.6918  13.2013  -2.3590          SL       False
+22  2022-03-28 06:00  2022-03-31 08:00  SELL  17.0672    17.6645  17.6716  15.8788  -2.2411          SL       False
+23  2022-03-31 23:00  2022-04-02 09:00  SELL  17.0412    17.6376  17.6447  15.8546  -2.1291          SL       False
+24  2022-04-04 19:00  2022-04-05 00:00  SELL  17.0442    17.6407  17.6478  15.8574  -2.0227          SL       False
+25  2022-04-05 15:00  2022-04-06 13:00  SELL  17.0912    15.9075  17.6964  15.9011  +3.8023          TP       False
+26  2022-04-11 11:00  2022-04-14 16:00  SELL  14.3463    13.3527  14.8543  13.3474  +4.1783          TP       False
+27  2022-04-17 05:00  2022-04-18 04:00  SELL  14.3692    13.3741  14.8781  13.3688  +4.5915          TP       False
+28  2022-04-19 14:00  2022-04-23 04:00  SELL  14.3033    13.3127  14.8098  13.3074  +5.0456          TP       False
+29  2022-05-30 07:00  2022-05-30 21:00  SELL   7.2111     7.4635   7.4665   6.7090  -2.8021          SL       False
+30  2022-06-16 00:00  2022-06-16 06:00  SELL   7.3161     6.8094   7.5752   6.8067  +5.2675          TP       False
+31  2022-06-20 15:00  2022-06-21 05:00  SELL   7.1681     7.4190   7.4220   6.6690  -2.9253          SL       False
+32  2022-06-24 14:00  2022-06-24 22:00  SELL   7.1421     7.3921   7.3951   6.6448  -2.7791          SL       False
+33  2022-06-25 03:00  2022-06-26 12:00  SELL   7.1261     7.3756   7.3785   6.6300  -2.6402          SL       False
+34  2022-06-26 14:00  2022-06-27 00:00  SELL   7.1571     6.6615   7.4106   6.6588  +4.9632          TP       False
+35  2022-07-19 03:00  2022-07-19 12:00  SELL   6.8723     7.1128   7.1156   6.3937  -2.7563          SL       False
+36  2022-07-20 23:00  2022-07-22 00:00  SELL   6.8683     7.1086   7.1115   6.3900  -2.6186          SL       False
+37  2022-07-23 02:00  2022-07-24 11:00  SELL   6.8683     7.1086   7.1115   6.3900  -2.4877          SL       False
+38  2022-07-25 01:00  2022-07-25 23:00  SELL   6.8862     6.4093   7.1301   6.4068  +4.6764          TP       False
+39  2022-07-28 00:00  2022-07-28 15:00  SELL   6.8503     7.0900   7.0929   6.3733  -2.5971          SL       False
+40  2022-07-28 15:00  2022-07-28 16:00  SELL   6.8563     7.0962   7.0991   6.3789  -2.4673          SL       False
+41  2022-08-19 17:00  2022-08-20 21:00  SELL   7.1641     6.6680   7.4178   6.6653  +4.6381          TP       False
+42  2022-08-24 01:00  2022-08-26 16:00  SELL   7.1371     6.6429   7.3899   6.6402  +5.0968          TP       False
+43  2022-09-05 11:00  2022-09-05 15:00  SELL   7.1132     7.3621   7.3651   6.6179  -2.8305          SL       False
+44  2022-09-08 07:00  2022-09-08 14:00  SELL   7.0962     7.3445   7.3475   6.6021  -2.6890          SL       False
+45  2022-09-14 02:00  2022-09-14 12:00  SELL   7.1212     7.3704   7.3733   6.6253  -2.5546          SL       False
+46  2022-09-19 06:00  2022-09-21 21:00  SELL   7.1401     6.6456   7.3930   6.6430  +4.8023          TP       False
+47  2022-09-23 11:00  2022-09-23 21:00  SELL   7.1361     7.3859   7.3889   6.6393  -2.6670          SL       False
+48  2022-10-02 23:00  2022-10-04 01:00  SELL   7.1971     7.4490   7.4520   6.6960  -2.5337          SL       False
+49  2022-10-11 02:00  2022-10-13 07:00  SELL   7.2081     6.7089   7.4634   6.7062  +4.7629          TP       False
+50  2022-10-14 02:00  2022-10-20 00:00  SELL   7.1951     6.6968   7.4499   6.6941  +5.2339          TP       False
+51  2022-10-25 19:00  2022-10-29 17:00  SELL   7.1841     7.4356   7.4385   6.6839  -2.9067          SL       False
+52  2022-11-09 03:00  2022-11-09 09:00  SELL   7.2251     6.7247   7.4810   6.7220  +5.4641          TP       False
+53  2022-11-10 22:00  2022-11-11 14:00  SELL   7.2421     6.7405   7.4986   6.7378  +6.0045          TP       False
+54  2022-11-26 16:00  2022-11-28 01:00  SELL   7.1681     6.6717   7.4220   6.6690  +6.5983          TP       False
+
+
+----------------------------------------------------------------------
+  Fetching XRP/USDT  [2022-01-01 ??? 2022-12-31]  1h
+----------------------------------------------------------------------
+23:06:32 [INFO] Fetching future XRP/USDT 2022-01-01 ??? 2022-12-31 (1h)
+23:06:39 [INFO] XRP/USDT  fetched 8761 candles  2022-01-01 ??? 2023-01-01
+23:06:39 [INFO]   XRP/USDT  8761 candles  2022-01-01 ??? 2023-01-01
+23:06:39 [INFO] XRP/USDT  futures backtest  candles=8761  leverage=5x  balance=$50.00  bias=short
+23:06:39 [INFO] timestamp     SELL  entry=0.8521  SL=0.8819  TP=0.7925  close 0.8521 within 0.43% below zone 0.8558 (strength=1)
+23:06:39 [INFO] timestamp     SELL  entry=0.7253  SL=0.7507  TP=0.6745  close 0.7253 within 0.17% below zone 0.7265 (strength=4)
+23:06:39 [INFO] timestamp     SELL  entry=0.7237  SL=0.7490  TP=0.6730  close 0.7237 within 0.26% below zone 0.7256 (strength=5)
+23:06:39 [INFO] timestamp     SELL  entry=0.7655  SL=0.7923  TP=0.7119  close 0.7655 within 0.34% below zone 0.7681 (strength=9)
+23:06:39 [INFO] timestamp     SELL  entry=0.7686  SL=0.7955  TP=0.7148  close 0.7686 within 0.21% below zone 0.7702 (strength=12)
+23:06:39 [INFO] timestamp     SELL  entry=0.7254  SL=0.7508  TP=0.6746  close 0.7254 within 0.20% below zone 0.7269 (strength=12)
+23:06:39 [INFO] timestamp     SELL  entry=0.6056  SL=0.6268  TP=0.5632  close 0.6056 within 0.27% below zone 0.6073 (strength=6)
+23:06:39 [INFO] timestamp     SELL  entry=0.6080  SL=0.6293  TP=0.5654  close 0.6080 within 0.33% below zone 0.6100 (strength=7)
+23:06:39 [INFO] timestamp     SELL  entry=0.6078  SL=0.6291  TP=0.5653  close 0.6078 within 0.37% below zone 0.6100 (strength=7)
+23:06:39 [INFO] timestamp     SELL  entry=0.6078  SL=0.6291  TP=0.5653  close 0.6078 within 0.33% below zone 0.6098 (strength=16)
+23:06:39 [INFO] timestamp     SELL  entry=0.6104  SL=0.6318  TP=0.5677  close 0.6104 within 0.15% below zone 0.6113 (strength=33)
+23:06:40 [INFO] timestamp     SELL  entry=0.6700  SL=0.6935  TP=0.6231  close 0.6700 within 0.48% below zone 0.6733 (strength=11)
+23:06:40 [INFO] timestamp     SELL  entry=0.8307  SL=0.8598  TP=0.7726  close 0.8307 within 0.46% below zone 0.8346 (strength=14)
+23:06:40 [INFO] timestamp     SELL  entry=0.7634  SL=0.7901  TP=0.7100  close 0.7634 within 0.03% below zone 0.7636 (strength=47)
+23:06:40 [INFO] timestamp     SELL  entry=0.8512  SL=0.8810  TP=0.7916  close 0.8512 within 0.03% below zone 0.8515 (strength=26)
+23:06:40 [INFO] timestamp     SELL  entry=0.7611  SL=0.7877  TP=0.7078  close 0.7611 within 0.36% below zone 0.7639 (strength=53)
+23:06:40 [INFO] timestamp     SELL  entry=0.7671  SL=0.7939  TP=0.7134  close 0.7671 within 0.17% below zone 0.7684 (strength=65)
+23:06:41 [INFO] timestamp     SELL  entry=0.6789  SL=0.7027  TP=0.6314  close 0.6789 within 0.37% below zone 0.6814 (strength=18)
+23:06:41 [INFO] timestamp     SELL  entry=0.7696  SL=0.7965  TP=0.7157  close 0.7696 within 0.23% below zone 0.7714 (strength=65)
+23:06:41 [INFO] timestamp     SELL  entry=0.7737  SL=0.8008  TP=0.7195  close 0.7737 within 0.42% below zone 0.7770 (strength=63)
+23:06:41 [INFO] timestamp     SELL  entry=0.7748  SL=0.8019  TP=0.7206  close 0.7748 within 0.14% below zone 0.7759 (strength=65)
+23:06:41 [INFO] timestamp     SELL  entry=0.7138  SL=0.7388  TP=0.6638  close 0.7138 within 0.21% below zone 0.7153 (strength=35)
+23:06:41 [INFO] timestamp     SELL  entry=0.7129  SL=0.7379  TP=0.6630  close 0.7129 within 0.35% below zone 0.7154 (strength=38)
+23:06:41 [INFO] timestamp     SELL  entry=0.7150  SL=0.7400  TP=0.6650  close 0.7150 within 0.02% below zone 0.7152 (strength=39)
+23:06:42 [INFO] timestamp     SELL  entry=0.7703  SL=0.7973  TP=0.7164  close 0.7703 within 0.38% below zone 0.7732 (strength=79)
+23:06:42 [INFO] timestamp     SELL  entry=0.7746  SL=0.8017  TP=0.7204  close 0.7746 within 0.31% below zone 0.7770 (strength=85)
+23:06:42 [INFO] timestamp     SELL  entry=0.8467  SL=0.8763  TP=0.7874  close 0.8467 within 0.36% below zone 0.8498 (strength=33)
+23:06:43 [INFO] timestamp     SELL  entry=0.8455  SL=0.8751  TP=0.7863  close 0.8455 within 0.29% below zone 0.8479 (strength=73)
+23:06:43 [INFO] timestamp     SELL  entry=0.7773  SL=0.8045  TP=0.7229  close 0.7773 within 0.38% below zone 0.7803 (strength=101)
+23:06:43 [INFO] timestamp     SELL  entry=0.7199  SL=0.7451  TP=0.6695  close 0.7199 within 0.40% below zone 0.7228 (strength=60)
+23:06:43 [INFO] timestamp     SELL  entry=0.7777  SL=0.8049  TP=0.7233  close 0.7777 within 0.00% below zone 0.7777 (strength=116)
+23:06:43 [INFO] timestamp     SELL  entry=0.7214  SL=0.7466  TP=0.6709  close 0.7214 within 0.28% below zone 0.7235 (strength=72)
+23:06:44 [INFO] timestamp     SELL  entry=0.6189  SL=0.6406  TP=0.5756  close 0.6189 within 0.35% below zone 0.6211 (strength=56)
+23:06:44 [INFO] timestamp     SELL  entry=0.6174  SL=0.6390  TP=0.5742  close 0.6174 within 0.21% below zone 0.6187 (strength=67)
+23:06:44 [INFO] timestamp     SELL  entry=0.6165  SL=0.6381  TP=0.5733  close 0.6165 within 0.30% below zone 0.6184 (strength=75)
+23:06:44 [INFO] timestamp     SELL  entry=0.6168  SL=0.6384  TP=0.5736  close 0.6168 within 0.25% below zone 0.6184 (strength=75)
+23:06:45 [INFO] timestamp     SELL  entry=0.4221  SL=0.4369  TP=0.3926  close 0.4221 within 0.25% below zone 0.4232 (strength=10)
+23:06:45 [INFO] timestamp     SELL  entry=0.4218  SL=0.4366  TP=0.3923  close 0.4218 within 0.37% below zone 0.4234 (strength=17)
+23:06:45 [INFO] timestamp     SELL  entry=0.4225  SL=0.4373  TP=0.3929  close 0.4225 within 0.31% below zone 0.4238 (strength=20)
+23:06:45 [INFO] timestamp     SELL  entry=0.4225  SL=0.4373  TP=0.3929  close 0.4225 within 0.31% below zone 0.4238 (strength=20)
+23:06:46 [INFO] timestamp     SELL  entry=0.4230  SL=0.4378  TP=0.3934  close 0.4230 within 0.04% below zone 0.4232 (strength=36)
+23:06:47 [INFO] timestamp     SELL  entry=0.4128  SL=0.4272  TP=0.3839  close 0.4128 within 0.28% below zone 0.4140 (strength=69)
+23:06:47 [INFO] timestamp     SELL  entry=0.4081  SL=0.4224  TP=0.3795  close 0.4081 within 0.31% below zone 0.4094 (strength=95)
+23:06:52 [INFO] timestamp     SELL  entry=0.3668  SL=0.3796  TP=0.3411  close 0.3668 within 0.31% below zone 0.3679 (strength=215)
+23:06:53 [INFO] timestamp     SELL  entry=0.3665  SL=0.3793  TP=0.3408  close 0.3665 within 0.37% below zone 0.3679 (strength=223)
+23:06:53 [INFO] timestamp     SELL  entry=0.3658  SL=0.3786  TP=0.3402  close 0.3658 within 0.23% below zone 0.3666 (strength=245)
+23:06:54 [INFO] timestamp     SELL  entry=0.3668  SL=0.3796  TP=0.3411  close 0.3668 within 0.13% below zone 0.3673 (strength=256)
+23:06:54 [INFO] timestamp     SELL  entry=0.3663  SL=0.3791  TP=0.3407  close 0.3663 within 0.40% below zone 0.3678 (strength=278)
+23:06:55 [INFO] timestamp     SELL  entry=0.3679  SL=0.3808  TP=0.3421  close 0.3679 within 0.11% below zone 0.3683 (strength=295)
+23:07:04 [INFO] timestamp     SELL  entry=0.4617  SL=0.4779  TP=0.4294  close 0.4617 within 0.35% below zone 0.4633 (strength=134)
+23:07:04 [INFO] timestamp     SELL  entry=0.4615  SL=0.4777  TP=0.4292  close 0.4615 within 0.43% below zone 0.4635 (strength=142)
+23:07:04 [INFO] timestamp     SELL  entry=0.4618  SL=0.4780  TP=0.4295  close 0.4618 within 0.09% below zone 0.4622 (strength=157)
+23:07:05 [INFO] timestamp     SELL  entry=0.4620  SL=0.4782  TP=0.4297  close 0.4620 within 0.35% below zone 0.4636 (strength=168)
+23:07:05 [INFO] timestamp     SELL  entry=0.4628  SL=0.4790  TP=0.4304  close 0.4628 within 0.33% below zone 0.4643 (strength=192)
+23:07:05 [INFO] timestamp     SELL  entry=0.4629  SL=0.4791  TP=0.4305  close 0.4629 within 0.31% below zone 0.4643 (strength=192)
+23:07:06 [INFO] timestamp     SELL  entry=0.3527  SL=0.3650  TP=0.3280  close 0.3527 within 0.49% below zone 0.3544 (strength=379)
+23:07:06 [INFO] timestamp     SELL  entry=0.3545  SL=0.3669  TP=0.3297  close 0.3545 within 0.11% below zone 0.3549 (strength=384)
+23:07:07 [INFO] timestamp     SELL  entry=0.3544  SL=0.3668  TP=0.3296  close 0.3544 within 0.39% below zone 0.3558 (strength=403)
+23:07:07 [INFO] timestamp     SELL  entry=0.3555  SL=0.3679  TP=0.3306  close 0.3555 within 0.12% below zone 0.3559 (strength=407)
+23:07:11 [INFO] timestamp     SELL  entry=0.3604  SL=0.3730  TP=0.3352  close 0.3604 within 0.41% below zone 0.3619 (strength=490)
+23:07:13 [INFO] timestamp     SELL  entry=0.3590  SL=0.3716  TP=0.3339  close 0.3590 within 0.35% below zone 0.3603 (strength=506)
+23:07:13 [INFO] timestamp     SELL  entry=0.3596  SL=0.3722  TP=0.3344  close 0.3596 within 0.19% below zone 0.3603 (strength=509)
+23:07:13 [INFO] XRP/USDT  futures backtest done  {'pair': 'XRP/USDT', 'leverage': '5x', 'initial_balance': 50.0, 'final_balance': 59.2324, 'total_return_pct': 18.46, 'total_trades': 62, 'win_rate_pct': 37.1, 'profit_factor': 1.087, 'expectancy_usdt': 0.1489, 'max_drawdown_pct': 32.42, 'liquidations': 0}
+
+======================================================================
+                               XRP/USDT                               
+======================================================================
+  Leverage          : 5x
+  Initial Balance   : $50.00
+  Final Balance     : $59.2324
+  Total Return      : +18.46%
+  Total Trades      : 62
+  Win Rate          : 37.1%
+  Profit Factor     : 1.087
+  Expectancy        : $0.1489 / trade
+  Max Drawdown      : 32.42%
+  Liquidations      : 0
+
+  --- Trade Log (62 trades) ---
+
+          entry_time         exit_time  side   entry exit_price      sl      tp      pnl exit_reason  liquidated
+0   2022-01-02 19:00  2022-01-05 19:00  SELL  0.8518     0.7928  0.8819  0.7925  +4.9449          TP       False
+1   2022-01-08 19:00  2022-01-08 21:00  SELL  0.7250     0.7504  0.7507  0.6745  -2.7461          SL       False
+2   2022-01-10 16:00  2022-01-11 04:00  SELL  0.7234     0.7487  0.7490  0.6730  -2.6089          SL       False
+3   2022-01-11 21:00  2022-01-12 14:00  SELL  0.7652     0.7920  0.7923  0.7119  -2.4785          SL       False
+4   2022-01-13 19:00  2022-01-21 00:00  SELL  0.7683     0.7151  0.7955  0.7148  +4.6592          TP       False
+5   2022-01-21 01:00  2022-01-21 12:00  SELL  0.7251     0.6749  0.7508  0.6746  +5.1200          TP       False
+6   2022-01-23 01:00  2022-01-23 23:00  SELL  0.6054     0.6265  0.6268  0.5632  -2.8434          SL       False
+7   2022-01-24 03:00  2022-01-24 10:00  SELL  0.6078     0.5657  0.6293  0.5654  +5.3451          TP       False
+8   2022-01-24 23:00  2022-01-26 04:00  SELL  0.6076     0.6288  0.6291  0.5653  -2.9684          SL       False
+9   2022-01-27 09:00  2022-02-01 09:00  SELL  0.6076     0.6288  0.6291  0.5653  -2.8201          SL       False
+10  2022-02-02 16:00  2022-02-04 16:00  SELL  0.6102     0.6315  0.6318  0.5677  -2.6791          SL       False
+11  2022-02-06 17:00  2022-02-07 02:00  SELL  0.6697     0.6932  0.6935  0.6231  -2.5452          SL       False
+12  2022-02-08 00:00  2022-02-08 01:00  SELL  0.8304     0.8594  0.8598  0.7726  -2.4180          SL       False
+13  2022-02-12 08:00  2022-02-12 15:00  SELL  0.7631     0.7898  0.7901  0.7100  -2.2971          SL       False
+14  2022-02-16 00:00  2022-02-17 18:00  SELL  0.8509     0.7919  0.8810  0.7916  +4.3183          TP       False
+15  2022-02-18 17:00  2022-02-18 22:00  SELL  0.7608     0.7874  0.7877  0.7078  -2.3982          SL       False
+16  2022-02-21 13:00  2022-02-21 22:00  SELL  0.7668     0.7137  0.7939  0.7134  +4.5082          TP       False
+17  2022-02-24 23:00  2022-02-25 00:00  SELL  0.6786     0.7024  0.7027  0.6314  -2.5036          SL       False
+18  2022-02-26 00:00  2022-02-27 19:00  SELL  0.7693     0.7160  0.7965  0.7157  +4.7064          TP       False
+19  2022-02-28 21:00  2022-03-01 14:00  SELL  0.7734     0.8005  0.8008  0.7195  -2.6137          SL       False
+20  2022-03-02 01:00  2022-03-04 19:00  SELL  0.7745     0.7209  0.8019  0.7206  +4.9134          TP       False
+21  2022-03-04 20:00  2022-03-05 12:00  SELL  0.7135     0.7385  0.7388  0.6638  -2.7287          SL       False
+22  2022-03-07 03:00  2022-03-07 06:00  SELL  0.7126     0.7376  0.7379  0.6630  -2.5923          SL       False
+23  2022-03-08 17:00  2022-03-09 03:00  SELL  0.7147     0.7397  0.7400  0.6650  -2.4627          SL       False
+24  2022-03-09 18:00  2022-03-11 21:00  SELL  0.7700     0.7969  0.7973  0.7164  -2.3396          SL       False
+25  2022-03-14 10:00  2022-03-17 22:00  SELL  0.7743     0.8014  0.8017  0.7204  -2.2227          SL       False
+26  2022-03-21 20:00  2022-03-28 05:00  SELL  0.8464     0.8760  0.8763  0.7874  -2.1116          SL       False
+27  2022-04-02 11:00  2022-04-06 00:00  SELL  0.8452     0.7866  0.8751  0.7863  +3.9695          TP       False
+28  2022-04-06 14:00  2022-04-11 09:00  SELL  0.7770     0.7232  0.8045  0.7229  +4.3620          TP       False
+29  2022-04-13 06:00  2022-04-15 02:00  SELL  0.7196     0.7448  0.7451  0.6695  -2.4225          SL       False
+30  2022-04-15 08:00  2022-04-21 22:00  SELL  0.7774     0.7236  0.8049  0.7233  +4.5539          TP       False
+31  2022-04-22 10:00  2022-04-25 00:00  SELL  0.7211     0.6712  0.7466  0.6709  +5.0042          TP       False
+32  2022-04-29 12:00  2022-04-30 23:00  SELL  0.6187     0.5758  0.6406  0.5756  +5.4991          TP       False
+33  2022-05-02 03:00  2022-05-04 18:00  SELL  0.6172     0.6388  0.6390  0.5742  -3.0540          SL       False
+34  2022-05-04 18:00  2022-05-04 19:00  SELL  0.6163     0.6378  0.6381  0.5733  -2.9013          SL       False
+35  2022-05-05 15:00  2022-05-07 22:00  SELL  0.6166     0.5739  0.6384  0.5736  +5.4540          TP       False
+36  2022-05-13 18:00  2022-05-13 21:00  SELL  0.4219     0.4367  0.4369  0.3926  -3.0289          SL       False
+37  2022-05-14 22:00  2022-05-15 20:00  SELL  0.4216     0.4364  0.4366  0.3923  -2.8775          SL       False
+38  2022-05-16 11:00  2022-05-16 19:00  SELL  0.4223     0.4371  0.4373  0.3929  -2.7337          SL       False
+39  2022-05-16 20:00  2022-05-17 04:00  SELL  0.4223     0.4371  0.4373  0.3929  -2.5971          SL       False
+40  2022-05-20 13:00  2022-05-24 13:00  SELL  0.4228     0.3935  0.4378  0.3934  +4.8821          TP       False
+41  2022-05-31 15:00  2022-06-03 18:00  SELL  0.4126     0.3841  0.4272  0.3839  +5.3649          TP       False
+42  2022-06-07 22:00  2022-06-10 16:00  SELL  0.4079     0.3797  0.4224  0.3795  +5.8955          TP       False
+43  2022-07-18 16:00  2022-07-20 03:00  SELL  0.3667     0.3795  0.3796  0.3411  -3.2741          SL       False
+44  2022-07-21 21:00  2022-07-25 14:00  SELL  0.3664     0.3410  0.3793  0.3408  +6.1547          TP       False
+45  2022-07-29 19:00  2022-07-30 13:00  SELL  0.3657     0.3785  0.3786  0.3402  -3.4180          SL       False
+46  2022-08-03 01:00  2022-08-08 06:00  SELL  0.3667     0.3795  0.3796  0.3411  -3.2472          SL       False
+47  2022-08-09 14:00  2022-08-10 14:00  SELL  0.3662     0.3790  0.3791  0.3407  -3.0849          SL       False
+48  2022-08-15 09:00  2022-08-17 00:00  SELL  0.3678     0.3806  0.3808  0.3421  -2.9307          SL       False
+49  2022-10-19 01:00  2022-10-20 18:00  SELL  0.4615     0.4296  0.4779  0.4294  +5.5093          TP       False
+50  2022-10-22 11:00  2022-10-27 00:00  SELL  0.4613     0.4775  0.4777  0.4292  -3.0596          SL       False
+51  2022-10-27 23:00  2022-10-29 08:00  SELL  0.4616     0.4778  0.4780  0.4295  -2.9067          SL       False
+52  2022-10-30 10:00  2022-11-04 08:00  SELL  0.4618     0.4780  0.4782  0.4297  -2.7614          SL       False
+53  2022-11-07 08:00  2022-11-07 16:00  SELL  0.4626     0.4788  0.4790  0.4304  -2.6234          SL       False
+54  2022-11-08 01:00  2022-11-08 04:00  SELL  0.4627     0.4307  0.4791  0.4305  +4.9316          TP       False
+55  2022-11-13 10:00  2022-11-14 02:00  SELL  0.3526     0.3281  0.3650  0.3280  +5.4193          TP       False
+56  2022-11-14 13:00  2022-11-14 20:00  SELL  0.3544     0.3668  0.3669  0.3297  -3.0096          SL       False
+57  2022-11-21 02:00  2022-11-21 23:00  SELL  0.3543     0.3667  0.3668  0.3296  -2.8592          SL       False
+58  2022-11-22 02:00  2022-11-22 13:00  SELL  0.3554     0.3678  0.3679  0.3306  -2.7163          SL       False
+59  2022-12-16 19:00  2022-12-19 16:00  SELL  0.3603     0.3353  0.3730  0.3352  +5.1062          TP       False
+60  2022-12-26 17:00  2022-12-27 08:00  SELL  0.3589     0.3714  0.3716  0.3339  -2.8357          SL       False
+61  2022-12-28 04:00  2022-12-30 01:00  SELL  0.3595     0.3346  0.3722  0.3344  +5.3307          TP       False
+
+
+======================================================================
+          BEAR MARKET 2022 - FULL SHORT FUTURES - COMPARISON          
+======================================================================
+Pair            Trades   Return%    WR%      PF   MaxDD%   Liq
+----------------------------------------------------------------------
+NEAR/USDT           60   +13.47%  36.7%   1.073   28.86%     0
+LINK/USDT           55   +46.63%  40.0%   1.289   24.50%     0
+XRP/USDT            62   +18.46%  37.1%   1.087   32.42%     0
+======================================================================

@@ -1,0 +1,32 @@
+defaults:
+  timeframe: "1h"
+  limit: 500
+  swing_window: 5
+  n_clusters: 5
+  threshold_pct: 0.3
+  stop_loss_pct: 1.5
+  take_profit_pct: 3.0
+  position_size_pct: 1.0
+  max_open_trades: 5
+  enabled: true
+
+pairs:
+  BTC/USDT:
+    position_size_pct: 2.0
+    threshold_pct: 0.25
+    n_clusters: 6
+
+  ETH/USDT:
+    position_size_pct: 1.5
+
+  BNB/USDT:
+    position_size_pct: 1.0
+
+  SOL/USDT:
+    stop_loss_pct: 2.0
+
+  XRP/USDT:
+    position_size_pct: 0.75
+
+  ADA/USDT:
+    enabled: false

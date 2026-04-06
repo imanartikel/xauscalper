@@ -1,0 +1,39 @@
+defaults:
+  enabled: true
+  timeframe: "1h"
+  limit: 500               # candles to fetch
+  position_size_pct: 1.0   # % of balance per trade
+  stop_loss_pct: 1.5        # % below entry for SL
+  take_profit_pct: 3.0      # % above entry for TP
+  sr_threshold_pct: 0.3     # proximity to S/R zone to trigger signal
+  swing_window: 5           # bars each side for swing detection
+  n_clusters: 5             # KMeans clusters for S/R zones
+  max_open_trades: 5        # global cap
+
+pairs:
+  BTC/USDT:
+    enabled: true
+    position_size_pct: 2.0
+    sr_threshold_pct: 0.25
+    n_clusters: 6
+
+  ETH/USDT:
+    enabled: true
+    position_size_pct: 1.5
+    sr_threshold_pct: 0.3
+
+  BNB/USDT:
+    enabled: true
+    position_size_pct: 1.0
+
+  SOL/USDT:
+    enabled: true
+    position_size_pct: 1.0
+    stop_loss_pct: 2.0
+
+  XRP/USDT:
+    enabled: true
+    position_size_pct: 0.75
+
+  ADA/USDT:
+    enabled: false
