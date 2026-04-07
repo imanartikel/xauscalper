@@ -1,0 +1,6 @@
+# Jangan commit file sensitif
+.env
+bot.log
+*.log
+__pycache__/
+*.pyc

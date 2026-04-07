@@ -1,0 +1,16 @@
+[Unit]
+Description=XAUUSD SR Scalper Telegram P&L Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/scalper_bot
+ExecStart=/root/scalper_bot/venv/bin/python3 /root/scalper_bot/telegram_pnl_bot.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
