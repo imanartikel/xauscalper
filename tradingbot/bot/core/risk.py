@@ -143,6 +143,7 @@ def calculate_position_size(
     risk_pct:  float,
     entry:     float,
     stop_loss: float,
+    leverage:  float = 1.0,
 ) -> float:
     """
     Fixed-fractional position sizing.
@@ -187,13 +188,23 @@ def calculate_position_size(
         log.error("calculate_position_size: entry == stop_loss (%.4f) — returning 0", entry)
         return 0.0
 
-    risk_amount    = balance * (risk_pct / 100)
+    risk_amount    = balance * leverage * (risk_pct / 100)
     position_size  = risk_amount / sl_distance
 
+    # Margin check: Initial margin (Size * Entry / Leverage) cannot exceed balance
+    required_margin = (position_size * entry) / leverage
+    if required_margin > balance * 0.95:  # 95% cap for safety
+        old_size = position_size
+        position_size = (balance * 0.95) * leverage / entry
+        log.warning(
+            "Margin limit reached — size reduced for safety: %.6f → %.6f",
+            old_size, position_size
+        )
+
     log.debug(
-        "sizing  balance=%.2f  risk=%.2f%%  entry=%.4f  sl=%.4f"
+        "sizing  balance=%.2f  leverage=%.1fx  risk=%.2f%%  entry=%.4f  sl=%.4f"
         "  sl_dist=%.4f  risk_amt=%.4f  qty=%.6f",
-        balance, risk_pct, entry, stop_loss,
+        balance, leverage, risk_pct, entry, stop_loss,
         sl_distance, risk_amount, position_size,
     )
     return position_size
@@ -203,21 +214,22 @@ def clamp_to_balance(
     amount:     float,
     entry:      float,
     balance:    float,
+    leverage:   float = 1.0,
     max_pct:    float = 95.0,
 ) -> float:
     """
-    Hard ceiling: position notional value cannot exceed max_pct% of balance.
+    Hard ceiling: position notional value cannot exceed max_pct% of balance × leverage.
 
     Prevents edge cases where a very tight SL causes an absurdly large
     position that the account can't fund.
 
         notional = amount × entry
-        if notional > balance × max_pct/100:
-            amount = (balance × max_pct/100) / entry
+        if notional > balance × leverage × max_pct/100:
+            amount = (balance × leverage × max_pct/100) / entry
 
     Returns the (possibly reduced) amount.
     """
-    max_notional = balance * (max_pct / 100)
+    max_notional = balance * leverage * (max_pct / 100)
     notional     = amount  * entry
 
     if notional > max_notional:

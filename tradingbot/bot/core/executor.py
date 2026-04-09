@@ -47,7 +47,6 @@ from utils.logger import (
     log_order_placed,
     log_order_closed,
     log_sl_hit,
-    alert,
     alert_error,
     log_fatal,
 )
@@ -84,6 +83,8 @@ def place_order(
     amount:     float,
     state:      StateManager,
     paper_mode: bool = True,
+    leverage:   int = 1,
+    margin_type: str = "CROSS",
 ) -> bool:
     """
     Open a new position — limit order at signal.entry.
@@ -106,7 +107,7 @@ def place_order(
     if paper_mode:
         return _paper_order(pair, side, amount, signal, state)
     else:
-        return _live_order(pair, side, amount, signal, state)
+        return _live_order(pair, side, amount, signal, state, leverage, margin_type)
 
 
 def _paper_order(
@@ -128,6 +129,7 @@ def _paper_order(
         price       = signal.entry,
         order_id    = "PAPER",
         fill_status = "simulated",
+        balance     = state.total_balance,
     )
     state.add_position(
         pair   = pair,
@@ -141,14 +143,32 @@ def _paper_order(
 
 
 def _live_order(
-    pair:   str,
-    side:   str,
-    amount: float,
-    signal: Signal,
-    state:  StateManager,
+    pair:        str,
+    side:        str,
+    amount:      float,
+    signal:      Signal,
+    state:       StateManager,
+    leverage:    int = 1,
+    margin_type: str = "CROSS",
 ) -> bool:
     """Submit a limit order to Binance and record it in state on confirmation."""
     ex = _ex()
+
+    # ── Futures Setup ────────────────────────────────────────────────────────
+    try:
+        # Pre-set leverage and margin mode (mandatory for every pair in Futures)
+        ex.set_leverage(leverage, pair)
+        try:
+            ex.set_margin_mode(margin_type.upper(), pair)
+        except ccxt.MarginModeAlreadySet:
+            pass  # already set to the desired mode, safe to ignore
+        except (ccxt.NotSupported, ccxt.BaseError) as exc:
+            log.warning("%s margin mode setup failed (non-fatal): %s", pair, exc)
+            
+    except Exception as exc:
+        log.error("%s leverage setup failed: %s", pair, exc)
+        alert_error(f"LEVERAGE SETUP FAILED {pair}", exc)
+        return False
 
     try:
         order = ex.create_limit_order(pair, side, amount, signal.entry)
@@ -229,24 +249,25 @@ def close_position(
     realised_pnl = _calc_pnl(pos, current_price)
     close_side   = "sell" if pos["side"] == "BUY" else "buy"
 
-    if reason == "SL":
-        log_sl_hit(pair, current_price, realised_pnl)
-    else:
-        log_order_closed(
-            pair   = pair,
-            side   = close_side,
-            amount = pos["amount"],
-            price  = current_price,
-            pnl    = realised_pnl,
-            reason = reason,
-        )
-
     if paper_mode:
         log.info(
             "[PAPER] CLOSE %s %s  price=%.4f  pnl=%+.4f  reason=%s",
             close_side.upper(), pair, current_price, realised_pnl, reason,
         )
         state.remove_position(pair, realised_pnl=realised_pnl)
+        new_balance = state.total_balance
+        if reason == "SL":
+            log_sl_hit(pair, current_price, realised_pnl, balance=new_balance)
+        else:
+            log_order_closed(
+                pair    = pair,
+                side    = close_side,
+                amount  = pos["amount"],
+                price   = current_price,
+                pnl     = realised_pnl,
+                reason  = reason,
+                balance = new_balance,
+            )
         return True
 
     # Live: market order to close
@@ -262,6 +283,17 @@ def close_position(
         return False
 
     state.remove_position(pair, realised_pnl=realised_pnl)
+    if reason == "SL":
+        log_sl_hit(pair, current_price, realised_pnl)
+    else:
+        log_order_closed(
+            pair   = pair,
+            side   = close_side,
+            amount = pos["amount"],
+            price  = current_price,
+            pnl    = realised_pnl,
+            reason = reason,
+        )
     return True
 
 
@@ -272,7 +304,7 @@ def close_position(
 def check_open_positions(
     state:      StateManager,
     paper_mode: bool = True,
-) -> None:
+) -> int:
     """
     Scan all tracked positions and close any that have breached SL or TP.
 
@@ -285,9 +317,10 @@ def check_open_positions(
     """
     positions = state.all_positions()
     if not positions:
-        return
+        return 0
 
     log.info("Checking %d open position(s)…", len(positions))
+    closed_count = 0
 
     for pair, pos in positions.items():
         try:
@@ -305,11 +338,13 @@ def check_open_positions(
 
         if hit_sl:
             log.info("%s  SL breached  price=%.4f  sl=%.4f", pair, price, sl)
-            close_position(pair, state, price, reason="SL", paper_mode=paper_mode)
+            if close_position(pair, state, price, reason="SL", paper_mode=paper_mode):
+                closed_count += 1
 
         elif hit_tp:
             log.info("%s  TP reached   price=%.4f  tp=%.4f", pair, price, tp)
-            close_position(pair, state, price, reason="TP", paper_mode=paper_mode)
+            if close_position(pair, state, price, reason="TP", paper_mode=paper_mode):
+                closed_count += 1
 
         else:
             log.debug(
@@ -317,6 +352,8 @@ def check_open_positions(
                 "unrealised_pnl=%+.4f",
                 pair, price, sl, tp, _calc_pnl(pos, price),
             )
+
+    return closed_count
 
 
 # ─────────────────────────────────────────────────────────────────────────────

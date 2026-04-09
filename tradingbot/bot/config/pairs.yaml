@@ -4,14 +4,14 @@ global:
   swing_window: 5
   n_clusters: 4
   sr_threshold_pct: 0.5
-  risk_per_trade_pct: 1.0
+  risk_per_trade_pct: 3.0
   stop_loss_pct: 3.5
   take_profit_pct: 7.0
   max_open_trades: 5
   daily_loss_limit_pct: 5.0
   paper_mode: true
   market_bias: "short"     # 'long' | 'short' | 'both' — filters signal direction
-  leverage: 5
+  leverage: 3
   margin_type: "cross"
   starting_balance: 50
 
@@ -23,6 +23,21 @@ pairs:
     enabled: true
 
   ETH/USDT:
+    enabled: true
+
+  NEAR/USDT:
+    enabled: false
+
+  LINK/USDT:
+    enabled: true
+
+  XRP/USDT:
+    enabled: false
+
+  LTC/USDT:
+    enabled: false
+
+  UNI/USDT:
     enabled: true
 
   ADA/USDT:

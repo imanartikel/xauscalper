@@ -186,28 +186,33 @@ def log_signal(
 def log_order_placed(
     pair: str, side: str, amount: float,
     price: float, order_id: str, fill_status: str,
+    balance: float = 0.0,
 ) -> None:
     _order_log.info(
         "%-12s  OPEN %-4s  qty=%.6f  price=%.4f  id=%s  status=%s",
         pair, side.upper(), amount, price, order_id, fill_status,
     )
-    alert(f"OPENED {side.upper()} {pair}  qty={amount:.4f}  @{price:.4f}")
+    bal_str = f"  balance={balance:.2f} USDT" if balance > 0 else ""
+    alert(f"OPENED {side.upper()} {pair}  qty={amount:.4f}  @{price:.4f}{bal_str}")
 
 
 def log_order_closed(
     pair: str, side: str, amount: float,
     price: float, pnl: float, reason: str = "",
+    balance: float = 0.0,
 ) -> None:
     _order_log.info(
         "%-12s  CLOSE %-4s  qty=%.6f  price=%.4f  pnl=%+.4f  reason=%s",
         pair, side.upper(), amount, price, pnl, reason,
     )
-    alert(f"CLOSED {pair}  pnl={pnl:+.4f}  reason={reason}")
+    bal_str = f"  balance={balance:.2f} USDT" if balance > 0 else ""
+    alert(f"CLOSED {pair}  pnl={pnl:+.4f}  reason={reason}{bal_str}")
 
 
-def log_sl_hit(pair: str, price: float, pnl: float) -> None:
+def log_sl_hit(pair: str, price: float, pnl: float, balance: float = 0.0) -> None:
     _order_log.warning("%-12s  STOP LOSS HIT  price=%.4f  pnl=%+.4f", pair, price, pnl)
-    alert(f"SL HIT — {pair}  price={price:.4f}  pnl={pnl:+.4f}", level="WARN")
+    bal_str = f"  balance={balance:.2f} USDT" if balance > 0 else ""
+    alert(f"SL HIT — {pair}  price={price:.4f}  pnl={pnl:+.4f}{bal_str}", level="WARN")
 
 
 # ── Risk / trade-gate events ──────────────────────────────────────────────────
@@ -221,8 +226,10 @@ def log_daily_pnl(pnl: float, limit_pct: float, balance: float) -> None:
         "daily_pnl=%+.4f  limit=%.1f%%  balance=%.2f",
         pnl, limit_pct, balance,
     )
+    from datetime import date
+    today = date.today().isoformat()
     alert(
-        f"Daily P&L: {pnl:+.4f}  limit={limit_pct:.1f}%  balance={balance:.2f}",
+        f"Daily P&L [{today}]: {pnl:+.4f}  limit={limit_pct:.1f}%  balance={balance:.2f}",
         level="INFO",
     )
 

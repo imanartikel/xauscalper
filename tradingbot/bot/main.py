@@ -99,13 +99,12 @@ def _startup() -> tuple[dict, StateManager]:
 # Per-pair pipeline
 # ─────────────────────────────────────────────────────────────────────────────
 
-def _run_pair(pair: str, cfg: dict, state: StateManager) -> None:
+def _run_pair(pair: str, cfg: dict, state: StateManager) -> bool:
     """
     Full pipeline for one pair:
         fetch → zones → signal → risk gate → size → place order
 
-    Any exception inside is caught and logged so one bad pair never
-    aborts the rest of the run.
+    Returns True if an order was successfully placed.
     """
     paper_mode = cfg.get("paper_mode", True)
 
@@ -118,11 +117,11 @@ def _run_pair(pair: str, cfg: dict, state: StateManager) -> None:
         )
     except Exception as exc:
         log.error("%s  fetch failed — skipping: %s", pair, exc)
-        return
+        return False
 
     if df.empty:
         log.warning("%s  empty DataFrame — skipping", pair)
-        return
+        return False
 
     # ── 2. Detect S/R zones ───────────────────────────────────────────────────
     zones = get_sr_zones(
@@ -139,6 +138,7 @@ def _run_pair(pair: str, cfg: dict, state: StateManager) -> None:
         threshold_pct   = cfg["sr_threshold_pct"],
         stop_loss_pct   = cfg["stop_loss_pct"],
         take_profit_pct = cfg["take_profit_pct"],
+        market_bias     = cfg.get("market_bias", "both"),
     )
     logger.log_signal(
         pair   = pair,
@@ -150,40 +150,49 @@ def _run_pair(pair: str, cfg: dict, state: StateManager) -> None:
     )
 
     if signal.action == "HOLD":
-        return
+        return False
 
     # ── 4. Risk gate ──────────────────────────────────────────────────────────
     allowed, reason = check_all(pair, signal, state, cfg)
     if not allowed:
-        return   # check_all already called log_skipped
+        return False  # check_all already called log_skipped
 
     # ── 5. Fetch balance + size position ─────────────────────────────────────
-    balance = _get_balance(paper_mode)
+    balance = _get_balance(state, paper_mode)
     if balance is None:
         log.error("%s  could not fetch balance — skipping", pair)
-        return
+        return False
 
     state.set_starting_balance(balance)   # anchors daily loss limit % for today
 
+    # ── 5. Position Sizing (with Leverage + No Compounding) ──────────────────
+    # 'No Compounding' means we size based on the start-of-day balance (or cfg balance)
+    # the user treats $50 as $250.
+    sizing_balance = state.total_balance if paper_mode else balance
+    
     amount = calculate_position_size(
-        balance   = balance,
+        balance   = sizing_balance,
         risk_pct  = cfg["risk_per_trade_pct"],
         entry     = signal.entry,
         stop_loss = signal.stop_loss,
+        leverage  = cfg["leverage"],
     )
-    amount = clamp_to_balance(amount, signal.entry, balance)
+    # check against real balance to ensure we have enough margin
+    amount = clamp_to_balance(amount, signal.entry, balance, leverage=cfg["leverage"])
 
     if amount <= 0:
         log.error("%s  position size is zero — skipping", pair)
-        return
+        return False
 
     # ── 6. Place order ────────────────────────────────────────────────────────
-    executor.place_order(
-        pair       = pair,
-        signal     = signal,
-        amount     = amount,
-        state      = state,
-        paper_mode = paper_mode,
+    return executor.place_order(
+        pair        = pair,
+        signal      = signal,
+        amount      = amount,
+        state       = state,
+        paper_mode  = paper_mode,
+        leverage    = cfg["leverage"],
+        margin_type = cfg["margin_type"],
     )
 
 
@@ -191,20 +200,15 @@ def _run_pair(pair: str, cfg: dict, state: StateManager) -> None:
 # Balance helper
 # ─────────────────────────────────────────────────────────────────────────────
 
-def _get_balance(paper_mode: bool) -> float | None:
+def _get_balance(state: StateManager, paper_mode: bool) -> float | None:
     """
     Return free USDT balance.
 
-    In paper mode, reads from state.json starting_balance if set, otherwise
-    returns a sensible default so paper trading works without credentials.
+    In paper mode, returns the dynamic balance tracked in state.json.
     In live mode, fetches from the exchange.
     """
     if paper_mode:
-        # Paper mode: return a fixed simulated balance.
-        # Once set_starting_balance() is called the first time, state tracks
-        # daily PnL against this. Override by setting PAPER_BALANCE in .env.
-        paper_bal = float(os.environ.get("PAPER_BALANCE", "10000.0"))
-        return paper_bal
+        return state.total_balance
 
     try:
         balance_info = data.get_exchange().fetch_balance()
@@ -231,9 +235,20 @@ def main() -> None:
     t_start = logger.log_run_start()
     paper_mode = cfg["global"].get("paper_mode", True)
 
+    # ── Balance Initialisation (Paper Mode) ───────────────────────────────────
+    if paper_mode:
+        # Priority: .env PAPER_BALANCE -> pairs.yaml starting_balance -> 10000.0
+        env_bal = os.environ.get("PAPER_BALANCE")
+        if env_bal:
+            init_bal = float(env_bal)
+        else:
+            init_bal = float(cfg["global"].get("starting_balance", 10000.0))
+        
+        state.set_total_balance(init_bal)
+
     try:
         # ── Check open positions (SL/TP monitoring) ───────────────────────────
-        executor.check_open_positions(state, paper_mode=paper_mode)
+        tx_count = executor.check_open_positions(state, paper_mode=paper_mode)
 
         # ── Iterate enabled pairs ─────────────────────────────────────────────
         pairs = enabled_pairs(cfg)
@@ -243,7 +258,8 @@ def main() -> None:
             pair_cfg = load_pair_config(pair, cfg)
             log.info("── %s ──", pair)
             try:
-                _run_pair(pair, pair_cfg, state)
+                if _run_pair(pair, pair_cfg, state):
+                    tx_count += 1
             except Exception as exc:
                 # Isolate per-pair failures — log full traceback but continue
                 log.error("%s  unhandled error: %s", pair, exc)
@@ -252,11 +268,18 @@ def main() -> None:
         # ── End-of-run housekeeping ───────────────────────────────────────────
         state.update_last_run()
         logger.log_run_end(t_start, daily_pnl=state.daily_pnl)
-        logger.log_daily_pnl(
-            pnl       = state.daily_pnl,
-            limit_pct = cfg["global"].get("daily_loss_limit_pct", 5.0),
-            balance   = _get_balance(paper_mode) or 0.0,
-        )
+
+        # Telegram PnL alert gating:
+        # Send ONLY if 4 hours passed OR a transaction occurred.
+        if state.should_notify_pnl(interval_hours=4) or tx_count > 0:
+            logger.log_daily_pnl(
+                pnl       = state.daily_pnl,
+                limit_pct = cfg["global"].get("daily_loss_limit_pct", 5.0),
+                balance   = _get_balance(state, paper_mode) or 0.0,
+            )
+            state.record_pnl_notif()
+        else:
+            log.info("Telegram status update skipped (cooldown active and no trades)")
 
     except KeyboardInterrupt:
         log.info("Interrupted by user")
